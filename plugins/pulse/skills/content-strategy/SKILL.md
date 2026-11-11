@@ -10,7 +10,7 @@ Answer "Based on recent winners from the last 30 days, build me a concrete conte
 ## Steps
 
 1. Call `whoami` to see the plan, the tools it can call and today's allowances.
-2. Call `get_brand_profile` for the app, audience and tone the strategy is for. Find the category: the one the person named (call `search` for its id), or the workspace's own.
+2. Call `get_brand_profile` for the app, audience and tone the strategy is for. Find the category: call `search` with the one the person named, or with the brand profile's category_slug for the workspace's own, and take the category name it returns. Pass that name as `category`, never an id or a slug.
 3. Call `category_patterns` for the last 30 days for the formats and trends that work, and how strong the evidence for each is.
 4. Call `top_videos` for the category over the last 30 days, ranked by views and again by breakout, for the winners.
 5. Call `hook_evidence` for the hook patterns that recur across those winners, with their sample sizes.

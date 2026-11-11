@@ -38,15 +38,11 @@ workspace. You can revoke that access at any time in Pulse under Settings, Conne
 Some tools need a paid plan. Each workflow checks with `whoami` first, and on Starter it says which parts are
 unavailable and falls back to what the plan includes.
 
-## Updating the skills
+## For maintainers
 
-Do not edit the files in `plugins/pulse/skills/` by hand. They are generated from the bodies the Pulse connector
-serves, so the plugin and the connector always say the same thing. To update them, run this from the Pulse webapp
-repository:
-
-```
-npx tsx scripts/export-connector-skills.ts --out <this repo>/plugins/pulse
-```
+The files in `plugins/pulse/skills/` are generated from the workflows the Pulse connector serves, so the plugin and the
+connector say the same thing. Do not edit them by hand here: change the workflow in Pulse, then re-export it into this
+repository and commit the result.
 
 ## Support
 

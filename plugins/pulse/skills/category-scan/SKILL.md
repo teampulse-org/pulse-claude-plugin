@@ -10,7 +10,7 @@ Answer "What formats are blowing up in my category right now?" for one category,
 ## Steps
 
 1. Call `whoami` to see the plan, the tools it can call and today's allowances.
-2. Find the category. If the person named one, call `search` with it and take the category id. If not, call `get_brand_profile` and use the workspace's category; if there is none, ask which category to scan.
+2. Find the category. If the person named one, call `search` with it and take the category name it returns. If not, call `get_brand_profile`, then call `search` with its category_slug and take the category name that returns; if there is none, ask which category to scan. Pass that name as `category` to the tools below, never an id or a slug.
 3. Call `category_overview` for the last 30 days: its metrics against other categories, the leading apps, how concentrated the views are, and the TikTok and Instagram split.
 4. Call `category_patterns` for the last 30 days for the formats and trends that work, and again for the last 7 days for the hook lines working this week.
 5. Call `top_videos` for the category ranked by breakout to find the apps and videos breaking out. Open one or two of them with `video_breakdown` when the format is not clear from the list.

@@ -13,6 +13,7 @@ Answer craft questions about UGC for apps from Pulse's playbook. The entries bel
 2. Find the entry below whose topic matches the question. Give its first line as the answer, then its explanation. Keep the wording; you may shorten the explanation when the person asked for a quick answer.
 3. When an entry suggests a follow-up question about real data (an app, an account), answer it with Pulse's tools, or through `ask_pulse` when the plan has no direct tool for it.
 4. When no entry covers the question, say the playbook does not cover it, and ask `ask_pulse` instead. If `ask_pulse` answers with status "running", wait the retry_after_seconds it gives, then call `ask_pulse_result` with its turn_id.
+5. When the person wants to act on an entry (hooks, a script or a creator brief for their app), send that request to `ask_pulse`, for example "Write hooks like <app>'s best openers" or "Write a script for <app>", and quote what it returns. Never write hooks, scripts or briefs yourself, not even from an entry's advice. If `ask_pulse` is not among the tools the plan can call, or Ask Pulse answers that writing needs a Pro plan or that today's allowance is used up, tell the person exactly that and stop.
 
 ## Playbook
 

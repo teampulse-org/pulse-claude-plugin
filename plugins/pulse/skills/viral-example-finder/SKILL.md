@@ -10,7 +10,7 @@ Answer "Find videos in my category with a screen recording demo of the app.", or
 ## Steps
 
 1. Call `whoami` to see the plan, the tools it can call and today's allowances.
-2. Find where to look. If the person named a category or app, call `search` with it and take its id. If not, call `get_brand_profile` and use the workspace's category.
+2. Find where to look. If the person named a category or app, call `search` with it and take the category name or the app id it returns. If not, call `get_brand_profile`, then call `search` with its category_slug and take the category name that returns. Pass a category as that name, never an id or a slug.
 3. Call `top_videos` for that category or app ranked by views, with a format or trend filter when one matches the kind of video asked for. Narrow the filter rather than asking for more videos.
 4. Call `video_breakdown` on the candidates to confirm each one really is that kind of video. Keep only the ones that are. Each breakdown counts as one analysis, so check what `whoami` says is left and stop at about six.
 
