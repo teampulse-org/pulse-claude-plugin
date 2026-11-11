@@ -1,0 +1,16 @@
+{
+  "name": "pulse",
+  "owner": {
+    "name": "UGC Pulse"
+  },
+  "metadata": {
+    "description": "UGC Pulse plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "pulse",
+      "source": "./plugins/pulse",
+      "description": "UGC Pulse workflows: category scans, competitor teardowns, creator reports, hooks and scripts from Pulse's short-video data."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "pulse",
+  "version": "0.1.0",
+  "description": "UGC Pulse workflows: category scans, competitor teardowns, creator reports, hooks and scripts from Pulse's short-video data. Uses the Pulse connector (OAuth sign-in, Pulse workspace required).",
+  "author": {
+    "name": "UGC Pulse",
+    "email": "hello@ugcpulse.app",
+    "url": "https://home.ugcpulse.app"
+  },
+  "homepage": "https://home.ugcpulse.app",
+  "repository": "https://github.com/teampulse-org/pulse-claude-plugin",
+  "license": "MIT",
+  "keywords": ["ugc", "tiktok", "instagram", "short-video", "creators", "hooks", "mcp"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
