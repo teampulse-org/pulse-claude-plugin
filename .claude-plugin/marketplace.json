@@ -8,7 +8,7 @@
   },
   "plugins": [
     {
-      "name": "pulse",
+      "name": "askpulse",
       "source": "./plugins/pulse",
       "description": "UGC Pulse workflows: category scans, competitor teardowns, creator reports, hooks and scripts from Pulse's short-video data."
     }

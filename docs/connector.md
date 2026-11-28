@@ -15,7 +15,7 @@ Using Claude Code? Install the plugin, which adds the connector and the workflow
 
 ```
 /plugin marketplace add teampulse-org/pulse-claude-plugin
-/plugin install pulse@pulse
+/plugin install askpulse@pulse
 ```
 
 ## Plans

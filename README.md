@@ -8,7 +8,7 @@ Instagram data, and each one cites the videos it used.
 
 ```
 /plugin marketplace add teampulse-org/pulse-claude-plugin
-/plugin install pulse@pulse
+/plugin install askpulse@pulse
 ```
 
 The plugin adds the Pulse connector:
