@@ -9,6 +9,7 @@
   },
   "homepage": "https://home.ugcpulse.app",
   "repository": "https://github.com/teampulse-org/pulse-claude-plugin",
+  "privacyPolicyUrl": "https://www.ugcpulse.app/privacy",
   "license": "MIT",
   "keywords": ["ugc", "tiktok", "instagram", "short-video", "creators", "hooks", "mcp"],
   "skills": "./skills/",

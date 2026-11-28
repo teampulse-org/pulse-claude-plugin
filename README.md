@@ -44,6 +44,11 @@ The files in `plugins/pulse/skills/` are generated from the workflows the Pulse 
 connector say the same thing. Do not edit them by hand here: change the workflow in Pulse, then re-export it into this
 repository and commit the result.
 
+## Privacy and terms
+
+The connector reads your Pulse workspace only with the access you approve at sign-in. See the
+[Privacy Policy](https://www.ugcpulse.app/privacy) and [Terms](https://www.ugcpulse.app/terms).
+
 ## Support
 
 Email hello@ugcpulse.app.
