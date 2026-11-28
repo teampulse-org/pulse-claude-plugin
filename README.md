@@ -20,6 +20,9 @@ https://home.ugcpulse.app/api/mcp
 The first time a skill calls Pulse, Claude Code opens a browser so you can sign in and approve access for one
 workspace. You can revoke that access at any time in Pulse under Settings, Connections.
 
+Using Claude on the web or desktop instead? See the [connector guide](docs/connector.md): how to connect, which
+plan includes which tools, limits, and what Pulse keeps.
+
 ## Workflows
 
 | Skill | What it does |
