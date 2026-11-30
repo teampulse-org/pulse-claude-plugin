@@ -1,6 +1,6 @@
 {
   "name": "askpulse",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "UGC Pulse workflows: category scans, competitor teardowns, creator reports, hooks and scripts from Pulse's short-video data. Uses the Pulse connector (OAuth sign-in, Pulse workspace required).",
   "author": {
     "name": "UGC Pulse",
