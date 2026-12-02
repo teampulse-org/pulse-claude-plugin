@@ -26,6 +26,10 @@ A paid Pulse plan is required. The first time a workflow calls Pulse, you sign i
 /plugin install askpulse@pulse
 ```
 
+## Demo video
+
+[Watch the Askpulse demo (2:28)](https://drive.google.com/file/d/1Sl5VmBxY6FB5JUUkvl2Tzyx2BywTLQ_9/view?usp=sharing)
+
 ## Example prompts
 
 - Tear down Duolingo's TikTok content: what's working, which accounts drive it, which hooks.
