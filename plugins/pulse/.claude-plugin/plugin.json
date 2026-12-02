@@ -1,7 +1,7 @@
 {
   "name": "askpulse",
   "version": "1.0.0",
-  "description": "UGC Pulse workflows: category scans, competitor teardowns, creator reports, hooks and scripts from Pulse's short-video data. Uses the Pulse connector (OAuth sign-in, Pulse workspace required).",
+  "description": "Research what makes app videos go viral on TikTok and Instagram, with ready-made workflows for teardowns, category scans, hooks and creator reports.",
   "author": {
     "name": "UGC Pulse",
     "email": "hello@ugcpulse.app",
@@ -11,7 +11,19 @@
   "repository": "https://github.com/teampulse-org/pulse-claude-plugin",
   "privacyPolicyUrl": "https://www.ugcpulse.app/privacy",
   "license": "MIT",
-  "keywords": ["ugc", "tiktok", "instagram", "short-video", "creators", "hooks", "mcp"],
+  "keywords": [
+    "ugc",
+    "tiktok",
+    "instagram",
+    "short-video",
+    "creators",
+    "hooks",
+    "mcp"
+  ],
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json"
+  "mcpServers": "./.mcp.json",
+  "displayName": "Askpulse",
+  "documentationUrl": "https://github.com/teampulse-org/pulse-claude-plugin#readme",
+  "supportUrl": "https://github.com/teampulse-org/pulse-claude-plugin#support",
+  "termsOfServiceUrl": "https://www.ugcpulse.app/terms"
 }

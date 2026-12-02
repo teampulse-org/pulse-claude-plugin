@@ -10,7 +10,8 @@
     {
       "name": "askpulse",
       "source": "./plugins/pulse",
-      "description": "UGC Pulse workflows: category scans, competitor teardowns, creator reports, hooks and scripts from Pulse's short-video data."
+      "description": "Research what makes app videos go viral on TikTok and Instagram, with ready-made workflows for teardowns, category scans, hooks and creator reports.",
+      "displayName": "Askpulse"
     }
   ]
 }
