@@ -21,20 +21,22 @@ A paid Pulse plan is required. The first time a workflow calls Pulse, you sign i
 
 ## Who writes Ask Pulse's answers
 
-Ask Pulse's answers are not written by Claude. Pulse's analyst writes them with an AI model from a third-party
-provider, currently Anthropic or OpenAI. UGC Pulse operates it, chooses the model and may switch or fall back between
-providers, and it may search the web when a question goes beyond the catalog. The providers are listed in the
+Ask Pulse's answers are written by AI models that UGC Pulse runs, not by the Claude you are talking to. Today those
+are Anthropic's Claude or OpenAI's GPT; UGC Pulse chooses them and may switch or fall back between providers, and Ask
+Pulse may search the web when a question goes beyond the catalog. The providers are listed in the
 [Privacy Policy](https://www.ugcpulse.app/privacy#ai-assistants). Everything else the plugin shows comes straight from
 Pulse's catalog.
 
-## Pulse plans in results
+## How Pulse promotes itself in results
 
-Results carry no ads or affiliate links. Pulse names its own plans in three places:
+Results carry no ads or affiliate links. Pulse promotes its own products in these places:
 
 - When a tool is not on your plan, its error names the Pulse plan that includes it.
 - `whoami` lists, for each tool your plan does not include, the plan that does.
-- When your Ask Pulse chat credits or a hook or script allowance run out, Ask Pulse says so and may suggest upgrading
-  to Pro.
+- When a hook or script allowance runs out, Ask Pulse says so and may suggest Pro. When your Ask Pulse chat credits
+  run out, it says so.
+- The UGC playbook's entry on finding creators, and some Ask Pulse answers on strategy, link to book a call with UGC
+  Pulse, including about Creator Pulse, its creator-finding service.
 
 ## Install
 

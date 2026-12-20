@@ -17,11 +17,11 @@ Ask Pulse is best for this because it builds the script or brief from the format
 4. If `ask_pulse` answers with status "running", wait the retry_after_seconds it gives, then call `ask_pulse_result` with its turn_id. Repeat until it is "done" or "failed".
 5. If the person wants changes (another length, another hook, a different setting), send that request to `ask_pulse` as a follow-up with the conversation_id from the answer.
 
-If Ask Pulse answers that script writing needs a Pro plan, or that today's script allowance is used up, tell the person exactly that. If they still want a script or brief, or ask you to write it yourself, you can: say plainly that it is not from Pulse and is not modelled on Pulse's videos.
+If `ask_pulse` is not on the plan, or Ask Pulse answers that script writing needs a Pro plan, or that today's script allowance is used up, tell the person exactly that. If they still want a script or brief, or ask you to write it yourself, you can: say plainly that it is not from Pulse and is not modelled on Pulse's videos.
 
 ## Answer
 
-Ask Pulse's script or brief as it returned it, quoted, with its timing and on-screen text intact, and the videos it was modelled on.
+Ask Pulse's script or brief as it returned it, quoted, with its timing and on-screen text intact, and the videos it was modelled on. If you wrote it yourself, say it is not from Pulse; it has no source video.
 
 ## Rules
 

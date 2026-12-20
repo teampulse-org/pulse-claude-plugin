@@ -17,11 +17,11 @@ Ask Pulse is best for this because it models each hook on the openers of the app
 4. If the person wants changes (shorter, another angle, more of them), send that request to `ask_pulse` as a follow-up with the conversation_id from the answer.
 5. Optionally call `video_breakdown` on a cited video to show the opener a hook was modelled on.
 
-If Ask Pulse answers that hook writing needs a Pro plan, or that today's hook allowance is used up, tell the person exactly that. If they still want hooks, or ask you to write them yourself, you can: say plainly that they are not from Pulse and are not modelled on Pulse's videos.
+If `ask_pulse` is not on the plan, or Ask Pulse answers that hook writing needs a Pro plan, or that today's hook allowance is used up, tell the person exactly that. If they still want hooks, or ask you to write them yourself, you can: say plainly that they are not from Pulse and are not modelled on Pulse's videos.
 
 ## Answer
 
-Ask Pulse's hooks as it returned them, quoted, each with the video it was modelled on. Add one line on what those openers have in common, from Ask Pulse's answer.
+Ask Pulse's hooks as it returned them, quoted, each with the video it was modelled on. Add one line on what those openers have in common, from Ask Pulse's answer. If you wrote the hooks yourself, say they are not from Pulse; they have no source video.
 
 ## Rules
 
