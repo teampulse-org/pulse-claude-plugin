@@ -23,7 +23,7 @@ On Starter (when `whoami` lists them as unavailable): `category_patterns` and `h
 - **Three to five concepts**, each one a format and a hook pattern, with why it fits this brand, how many videos of it to make in the next two weeks, and the example video to model it on.
 - **What to skip**: a format that is popular in the category but does not fit this brand, if there is one.
 
-Name hook patterns and formats from Pulse's evidence; do not write the hook lines or scripts here. For written hooks or a script, the person can run the hook writer or script and brief workflow, which go through Ask Pulse.
+This workflow names hook patterns and formats from Pulse's evidence rather than full hook lines or scripts. For written hooks or a script modelled on Pulse's videos, the person can run the hook writer or script and brief workflow, which go through Ask Pulse.
 
 ## Rules
 

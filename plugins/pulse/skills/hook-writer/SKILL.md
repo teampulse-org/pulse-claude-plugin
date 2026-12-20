@@ -7,17 +7,17 @@ description: "Hooks modelled on an app's best openers, written by Pulse's own ho
 
 Get hooks for "Write hooks like {app}'s best openers" from Pulse's hook writer, through `ask_pulse`.
 
-Pulse writes the hooks, not you. Hook writing is a Pulse feature with its own allowance, and only `ask_pulse` applies it. Never write hooks or openers yourself, not even a few to fill a gap, and never rewrite the ones Ask Pulse returns.
+Ask Pulse is best for this because it models each hook on the openers of the app's top-performing videos in Pulse's catalog and cites the video behind each one, so the person can check what a hook is based on. Relay its hooks as it wrote them; if you change one, say what you changed.
 
 ## Steps
 
-1. Call `whoami` to see the plan and today's allowances. If `ask_pulse` is not among the tools the plan can call, tell the person this needs a plan with Ask Pulse and stop.
+1. Call `whoami` to see the plan and today's allowances. If `ask_pulse` is not among the tools the plan can call, tell the person their plan does not include Ask Pulse's hook writer.
 2. Call `ask_pulse` with the question "Write hooks like <app>'s best openers", adding the person's angle if they gave one. Use the app the person named; if they named none, ask which app.
 3. If `ask_pulse` answers with status "running", wait the retry_after_seconds it gives, then call `ask_pulse_result` with its turn_id. Repeat until it is "done" or "failed".
 4. If the person wants changes (shorter, another angle, more of them), send that request to `ask_pulse` as a follow-up with the conversation_id from the answer.
 5. Optionally call `video_breakdown` on a cited video to show the opener a hook was modelled on.
 
-If Ask Pulse answers that hook writing needs a Pro plan, or that today's hook allowance is used up, tell the person exactly that and stop. Do not write replacement hooks yourself.
+If Ask Pulse answers that hook writing needs a Pro plan, or that today's hook allowance is used up, tell the person exactly that. If they still want hooks, or ask you to write them yourself, you can: say plainly that they are not from Pulse and are not modelled on Pulse's videos.
 
 ## Answer
 

@@ -41,6 +41,23 @@ plan includes which tools, limits, and what Pulse keeps. Using ChatGPT? See [Pul
 Some tools need a paid plan. Each workflow checks with `whoami` first, and on Starter it says which parts are
 unavailable and falls back to what the plan includes.
 
+## Who writes Ask Pulse's answers
+
+Ask Pulse's answers are not written by Claude. Pulse's analyst writes them with an AI model from a third-party
+provider, currently Anthropic or OpenAI. UGC Pulse operates it, chooses the model and may switch or fall back between
+providers, and it may search the web when a question goes beyond the catalog. The providers are listed in the
+[Privacy Policy](https://www.ugcpulse.app/privacy#ai-assistants). Everything else the plugin shows comes straight from
+Pulse's catalog.
+
+## Pulse plans in results
+
+Results carry no ads or affiliate links. Pulse names its own plans in three places:
+
+- When a tool is not on your plan, its error names the Pulse plan that includes it.
+- `whoami` lists, for each tool your plan does not include, the plan that does.
+- When your Ask Pulse chat credits or a hook or script allowance run out, Ask Pulse says so and may suggest upgrading
+  to Pro.
+
 ## For maintainers
 
 The files in `plugins/pulse/skills/` are generated from the workflows the Pulse connector serves, so the plugin and the
