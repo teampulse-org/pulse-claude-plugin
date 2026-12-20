@@ -29,14 +29,12 @@ Pulse's catalog.
 
 ## How Pulse promotes itself in results
 
-Results carry no ads or affiliate links. Pulse promotes its own products in these places:
+Results carry no ads, affiliate links or booking links. Pulse promotes its own products in these places:
 
 - When a tool is not on your plan, its error names the Pulse plan that includes it.
 - `whoami` lists, for each tool your plan does not include, the plan that does.
 - When a hook or script allowance runs out, Ask Pulse says so and may suggest Pro. When your Ask Pulse chat credits
   run out, it says so.
-- The UGC playbook's entry on finding creators, and some Ask Pulse answers on strategy, link to book a call with UGC
-  Pulse, including about Creator Pulse, its creator-finding service.
 
 ## Install
 

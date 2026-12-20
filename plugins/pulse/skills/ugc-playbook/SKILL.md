@@ -146,12 +146,10 @@ How you find creators depends on which kind you're hiring: canvas creators are h
 **For canvas or high-volume UGC**, you need people who can make a lot of videos, not people with a following.
 - Reach out to people with "UGC creator" in their bio.
 - Use a platform like SideShift, or similar marketplaces.
-- [Get in touch with us](https://cal.com/vatsal-sanghvi/ugcpulse).
 
 **For creators and influencers**, you need the right audience and content that feels natural for your product.
 - Scroll TikTok and Instagram for people already making content your audience watches.
 - Judge their typical video, not their one viral hit.
-- Talk to us: Creator Pulse is our product for finding the right creators for your product. [Get in touch](https://cal.com/vatsal-sanghvi/ugcpulse).
 
 ### Running UGC as ads
 
